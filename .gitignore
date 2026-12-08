@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+.env
+*.keras
+*.h5
+*.pkl
+DadosMT5/modelos/
+DadosMT5/*.csv
+DadosMT5/*.json
+DadosMT5/snapshots_calendario/
+*.log
+.DS_Store

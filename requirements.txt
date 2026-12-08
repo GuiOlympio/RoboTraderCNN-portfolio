@@ -1,0 +1,6 @@
+MetaTrader5
+tensorflow
+numpy
+pandas
+scikit-learn
+requests
